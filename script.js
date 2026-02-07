@@ -87,3 +87,39 @@ document.querySelectorAll('.habilidad').forEach(habilidad => {
     habilidad.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
     observador.observe(habilidad);
 });
+
+// Carrusel de Deportes
+let currentDeporte = 0;
+const deportesSlides = document.querySelectorAll('.deporte-slide');
+const totalDeportes = deportesSlides.length;
+
+function mostrarDeporte(index) {
+    deportesSlides.forEach(slide => {
+        slide.classList.remove('active', 'prev');
+    });
+    
+    deportesSlides[index].classList.add('active');
+    
+    // Actualizar indicadores
+    document.querySelectorAll('.indicador').forEach((ind, i) => {
+        ind.classList.toggle('active', i === index);
+    });
+}
+
+function cambiarDeporte(direccion) {
+    currentDeporte = (currentDeporte + direccion + totalDeportes) % totalDeportes;
+    mostrarDeporte(currentDeporte);
+}
+
+function irADeporte(index) {
+    currentDeporte = index;
+    mostrarDeporte(currentDeporte);
+}
+
+// Inicializar primer deporte
+mostrarDeporte(0);
+
+// Auto-cambio de carrusel cada 5 segundos
+setInterval(() => {
+    cambiarDeporte(1);
+}, 5000);

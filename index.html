@@ -15,6 +15,7 @@
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#deportes">Deportes</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
             <div class="hamburger" id="hamburger">
@@ -41,7 +42,7 @@
         <h2>Mis Proyectos</h2>
         <div class="proyectos-grid">
             <div class="proyecto-card">
-                <div class="proyecto-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <div class="proyecto-img" style="background: linear-gradient(135deg, #0066cc 0%, #003d99 100%);"></div>
                 <h3>Aplicación Web Interactiva</h3>
                 <p>Plataforma de gestión de tareas con persistencia de datos en localStorage.</p>
                 <div class="proyecto-tags">
@@ -61,7 +62,7 @@
             </div>
 
             <div class="proyecto-card">
-                <div class="proyecto-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                <div class="proyecto-img" style="background: linear-gradient(135deg, #0099ff 0%, #0066cc 100%);"></div>
                 <h3>Galería de Imágenes</h3>
                 <p>Galería responsive con filtros dinámicos y lightbox interactivo.</p>
                 <div class="proyecto-tags">
@@ -81,7 +82,7 @@
             </div>
 
             <div class="proyecto-card">
-                <div class="proyecto-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                <div class="proyecto-img" style="background: linear-gradient(135deg, #0066cc 0%, #0099ff 100%);"></div>
                 <h3>Calculadora Avanzada</h3>
                 <p>Calculadora con historial, temas oscuro/claro y operaciones complejas.</p>
                 <div class="proyecto-tags">
@@ -133,6 +134,78 @@
                     <li>Figma</li>
                 </ul>
             </div>
+        </div>
+    </section>
+
+    <!-- Sección de Deportes Extremos -->
+    <section id="deportes" class="deportes">
+        <h2>Mis Deportes Extremos Favoritos</h2>
+        <p class="subtitulo-deportes">Cuando no estoy programando, me encanta vivir al máximo</p>
+        
+        <div class="carrusel-container">
+            <button class="carrusel-btn anterior" onclick="cambiarDeporte(-1)">❮</button>
+            
+            <div class="carrusel">
+                <div class="deporte-slide">
+                    <div class="deporte-imagen" style="background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);"></div>
+                    <h3>Skydiving</h3>
+                    <p>Lanzarse desde el cielo a 200 km/h es la experiencia más adrenalinante que existe</p>
+                    <div class="deporte-info">
+                        <span class="nivel">🔥 Extremo</span>
+                        <span class="intensidad">Intensidad: 10/10</span>
+                    </div>
+                </div>
+
+                <div class="deporte-slide">
+                    <div class="deporte-imagen" style="background: linear-gradient(135deg, #00b4d8 0%, #0096c7 100%);"></div>
+                    <h3>Surf</h3>
+                    <p>Dominar las olas del océano te conecta con la naturaleza de una manera única</p>
+                    <div class="deporte-info">
+                        <span class="nivel">🌊 Acuático</span>
+                        <span class="intensidad">Intensidad: 8/10</span>
+                    </div>
+                </div>
+
+                <div class="deporte-slide">
+                    <div class="deporte-imagen" style="background: linear-gradient(135deg, #6a4c93 0%, #1982c4 100%);"></div>
+                    <h3>Rock Climbing</h3>
+                    <p>Escalar montañas requiere fuerza, técnica y determinación mental</p>
+                    <div class="deporte-info">
+                        <span class="nivel">⛰️ Montaña</span>
+                        <span class="intensidad">Intensidad: 9/10</span>
+                    </div>
+                </div>
+
+                <div class="deporte-slide">
+                    <div class="deporte-imagen" style="background: linear-gradient(135deg, #f44747 0%, #d32f2f 100%);"></div>
+                    <h3>Motocross</h3>
+                    <p>Acelerar a fondo en pistas de tierra desafía tus límites físicos</p>
+                    <div class="deporte-info">
+                        <span class="nivel">🏍️ Motor</span>
+                        <span class="intensidad">Intensidad: 9/10</span>
+                    </div>
+                </div>
+
+                <div class="deporte-slide">
+                    <div class="deporte-imagen" style="background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);"></div>
+                    <h3>Bungee Jumping</h3>
+                    <p>Saltar al vacío amarrado con una cuerda te da la sensación de volar</p>
+                    <div class="deporte-info">
+                        <span class="nivel">⚡ Épico</span>
+                        <span class="intensidad">Intensidad: 10/10</span>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carrusel-btn siguiente" onclick="cambiarDeporte(1)">❯</button>
+        </div>
+
+        <div class="carrusel-indicadores">
+            <span class="indicador active" onclick="irADeporte(0)"></span>
+            <span class="indicador" onclick="irADeporte(1)"></span>
+            <span class="indicador" onclick="irADeporte(2)"></span>
+            <span class="indicador" onclick="irADeporte(3)"></span>
+            <span class="indicador" onclick="irADeporte(4)"></span>
         </div>
     </section>
 
