@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Desarrollador Full Stack</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navegación -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">DevPortafolio</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>¡Bienvenido!</h1>
+            <p>Soy un desarrollador apasionado por crear soluciones digitales innovadoras</p>
+            <button class="btn-primary" onclick="document.getElementById('proyectos').scrollIntoView({behavior: 'smooth'})">
+                Ver mi trabajo
+            </button>
+        </div>
+    </section>
+
+    <!-- Sección de Proyectos -->
+    <section id="proyectos" class="proyectos">
+        <h2>Mis Proyectos</h2>
+        <div class="proyectos-grid">
+            <div class="proyecto-card">
+                <div class="proyecto-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <h3>Aplicación Web Interactiva</h3>
+                <p>Plataforma de gestión de tareas con persistencia de datos en localStorage.</p>
+                <div class="proyecto-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                <button class="btn-small" onclick="toggleDetalles(this)">Ver detalles</button>
+                <div class="proyecto-detalles" style="display:none;">
+                    <p>Características principales:</p>
+                    <ul>
+                        <li>Crear y eliminar tareas</li>
+                        <li>Marcar como completadas</li>
+                        <li>Datos persistentes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="proyecto-card">
+                <div class="proyecto-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                <h3>Galería de Imágenes</h3>
+                <p>Galería responsive con filtros dinámicos y lightbox interactivo.</p>
+                <div class="proyecto-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                <button class="btn-small" onclick="toggleDetalles(this)">Ver detalles</button>
+                <div class="proyecto-detalles" style="display:none;">
+                    <p>Características principales:</p>
+                    <ul>
+                        <li>Filtrado por categorías</li>
+                        <li>Visualización en lightbox</li>
+                        <li>Diseño responsive</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="proyecto-card">
+                <div class="proyecto-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                <h3>Calculadora Avanzada</h3>
+                <p>Calculadora con historial, temas oscuro/claro y operaciones complejas.</p>
+                <div class="proyecto-tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                <button class="btn-small" onclick="toggleDetalles(this)">Ver detalles</button>
+                <div class="proyecto-detalles" style="display:none;">
+                    <p>Características principales:</p>
+                    <ul>
+                        <li>Historial de cálculos</li>
+                        <li>Modo oscuro/claro</li>
+                        <li>Funciones matemáticas avanzadas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Habilidades -->
+    <section id="habilidades" class="habilidades">
+        <h2>Habilidades</h2>
+        <div class="habilidades-container">
+            <div class="habilidad">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3 / Responsive Design</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>React</li>
+                </ul>
+            </div>
+            <div class="habilidad">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>Bases de Datos</li>
+                    <li>REST APIs</li>
+                </ul>
+            </div>
+            <div class="habilidad">
+                <h3>Herramientas</h3>
+                <ul>
+                    <li>Git / GitHub</li>
+                    <li>VS Code</li>
+                    <li>NPM</li>
+                    <li>Figma</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contacto">
+        <h2>Ponte en Contacto</h2>
+        <form class="formulario-contacto" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar Mensaje</button>
+            <div id="mensaje-confirmacion" style="display:none; margin-top: 1rem; padding: 1rem; background: #d4edda; color: #155724; border-radius: 5px;">
+                ¡Gracias! Tu mensaje ha sido recibido.
+            </div>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 DevPortafolio. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
